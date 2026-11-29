@@ -270,6 +270,14 @@
 | GRR          | Group Ranked Returns                 |
 
 
+### Researcj
+| Command                          | Description                            |
+|-------------------------------|----------------------------------------|
+| RES  | Research Home          |
+| DS   | Document Search        |
+| ENTC | Research Entitlements  |
+
+
 ### BI Strategy
 | Command                          | Description                            |
 |-------------------------------|----------------------------------------|
