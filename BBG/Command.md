@@ -92,6 +92,12 @@
 | READ, JREAD  | Most Read Stories                    |
 | CVID         | Covid                                |
 | ALRT         | Alerts Manager                       |
+| ALRT TIME    | Alert Manager: Time Alerts           |
+| NLRT	       | News Searches & Alerts               | 
+| MREP         | Morning Report                       |  
+| BLRT	       | Bloomberg Alert Catcher              | 
+| MLRT	       | Market Alerts                        | 
+| MLRT NEW     | 	Market Alerts: Create Market Alert  | 
 | FRNT         | Front                                |
 | MLIV         | Market Live                          |
 | FIRS         | First Word                           |
