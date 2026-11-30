@@ -289,6 +289,8 @@
 | BI STOXG CHINA            |                                        |
 | SPX Index EA              |                                        |
 | BBI                       | Best of BI                             |
+| BI PRODG DEQ              | Daily Equity                           |
+
 
 ### Bloomberg Intelligence Analysts
 | Command               | Analyst Name     |
