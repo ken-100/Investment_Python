@@ -270,10 +270,11 @@
 | GRR          | Group Ranked Returns                 |
 
 
-### Researcj
+### Research
 | Command                          | Description                            |
 |-------------------------------|----------------------------------------|
 | RES  | Research Home          |
+| BRJ  | Research Japanese      |
 | DS   | Document Search        |
 | ENTC | Research Entitlements  |
 
@@ -287,6 +288,7 @@
 | BI STOXN SPXGUID \|2630-2-Q\|Q46\|\|USD |                          |
 | BI STOXG CHINA            |                                        |
 | SPX Index EA              |                                        |
+| BBI                       | Best of BI                             |
 
 ### Bloomberg Intelligence Analysts
 | Command               | Analyst Name     |
@@ -360,13 +362,16 @@
 | OPEC | OPEC Production and Price |  |
 | FDM  | Commodity Fundamentals |  |
                      
-
   
 ### Active Commodity ETF
 | Ticker                  | Description              |
 |-----------------------|--------------------------|
 |COM US Equity   |           |
 
+### REIT
+| Command | Description | Notes |
+| --- | --- | --- |
+| FUDO | Japanese Real Estage |  |
 
 
 
@@ -466,6 +471,9 @@
 | FTW      | Factor to Watch              |
 | FTW FRR  | Bar Chart                    |
 | BQIQ     | Overview of BQuant           |
+| DRIV     | Drivers                      |
+| EQBT     | Equity Backtesting           |
+| FTST     | Factor Backtester            |
 
 ### Option
 | Command      | Description         |
