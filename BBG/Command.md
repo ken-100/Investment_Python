@@ -351,6 +351,7 @@
 ### Commodity
 | Command | Description | Notes |
 | --- | --- | --- |
+| GLCO | Global Commodity Prices |  |
 | CPFC | Commodity Price Forecasts | Future Price, Forecasts from Broker |
 | LINE | Global Commodity Flows |  |
 | NRGZ | Energy Industry Reports |  |
